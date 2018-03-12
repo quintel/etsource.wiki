@@ -23,3 +23,5 @@ Allowed GQL statements:
 - graph_attribute = demand
 - query = DATASET_INPUT(etlocal_test_key) * 5
 ```
+
+This query will set the demand of `households_final_demand_electricity` by multiplying the input from `etlocal_test_key` by 5.
