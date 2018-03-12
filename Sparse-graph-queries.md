@@ -6,12 +6,6 @@ A sparse graph query is a query with which an attribute can be set in the sparse
 
 A sparse graph query is a GQL with some quirks. There are three attributes which you can set:
 
-```ruby
-- graph_key
-- graph_attribute
-- query
-```
-
 #### `graph_key`
 
 A key which specifies either a node or an edge.
