@@ -4,6 +4,26 @@ A sparse graph query is a query with which an attribute can be set in the sparse
 
 ## Syntax
 
+A sparse graph query is a GQL with some quirks. There are three attributes which you can set:
+
+```ruby
+- graph_key
+- graph_attribute
+- query
+```
+
+#### `graph_key`
+
+A key which specifies either a node or an edge.
+
+#### `graph_attribute`
+
+A key which specifies which attribute to take. 
+
+#### `query`
+
+A GQL statement.
+
 Allowed GQL statements:
 
 - `DATASET_INPUT(key)` (Reads an input from the ETLocal front-end, unless the key is [a direct sparse graph key](https://github.com/quintel/etlocal/wiki/Making-changes-to-the-interface#items))
