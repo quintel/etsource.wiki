@@ -6,7 +6,7 @@ A sparse graph query is a query with which an attribute can be set in the sparse
 
 Allowed GQL statements:
 
-- `DATASET_INPUT(key)` (Reads an input from the ETLocal front-end, unless the key is [a direct sparse graph key](https://github.com/quintel/etlocal/wiki/Making-changes-to-the-interface))
+- `DATASET_INPUT(key)` (Reads an input from the ETLocal front-end, unless the key is [a direct sparse graph key](https://github.com/quintel/etlocal/wiki/Making-changes-to-the-interface#items))
 - `EB(use, carrier)` (Reads from the parent's dataset energy balance)
 - `AREA(key)` (Reads from the parent's dataset area file)
 - `SHARE(key, attribute)` (Reads from the parent's dataset share values)
