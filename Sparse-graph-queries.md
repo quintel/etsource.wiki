@@ -16,8 +16,6 @@ Allowed GQL statements:
 - `TIME_CURVE(key, attr)` (Reads from the parent's dataset time curve)
 - `DEMAND(key, attr)` (Reads a demand from the parent's dataset demands)
 
-All these attributes will be queried from the parent attributes. 
-
 **Example:**
 
 ```ruby
