@@ -2,17 +2,14 @@
 
 A sparse graph query is a query with which an attribute can be set in the sparse graph. This is usually a combination of an input from ETLocal and a serie of queryable attributes.
 
+The file name has to be chosen carefully as it will detail which part of the graph you are going to change and which attribute. Semantically this looks like:
+
+- <node_key>+<attribute> (for example: `households_final_demand_electricity+demand`)
+- <edge_key>+<attribute> (for example: `households_water_heater_coal-households_water_heater_coal_aggregator@useable_heat+child_share`)
+
 ## Syntax
 
-A sparse graph query is a GQL with some quirks. There are three attributes which you can set:
-
-#### `graph_key`
-
-A key which specifies either a node or an edge.
-
-#### `graph_attribute`
-
-A key which specifies which attribute to take. 
+A sparse graph query is a GQL with some quirks. There is one attribute which you can set:
 
 #### `query`
 
