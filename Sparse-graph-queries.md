@@ -31,8 +31,7 @@ Allowed GQL statements:
 **Example:**
 
 ```ruby
-- graph_key = households_final_demand_electricity
-- graph_attribute = demand
+# households_final_demand_electricity+demand.ad
 - query = DATASET_INPUT(etlocal_test_key) * 5
 ```
 
