@@ -4,8 +4,8 @@ A sparse graph query is a query with which an attribute can be set in the sparse
 
 The file name has to be chosen carefully as it will detail which part of the graph you are going to change and which attribute. Semantically this looks like:
 
-- <node_key>+<attribute> (for example: `households_final_demand_electricity+demand`)
-- <edge_key>+<attribute> (for example: `households_water_heater_coal-households_water_heater_coal_aggregator@useable_heat+child_share`)
+- `<node_key>+<attribute>` (for example: `households_final_demand_electricity+demand`)
+- `<edge_key>+<attribute>` (for example: `households_water_heater_coal-households_water_heater_coal_aggregator@useable_heat+child_share`)
 
 ## Syntax
 
