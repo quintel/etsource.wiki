@@ -19,6 +19,9 @@ Allowed GQL statements:
 
 - `DATASET_INPUT(key)` (Reads an input from the ETLocal front-end, unless the key is [a direct sparse graph key](https://github.com/quintel/etlocal/wiki/Making-changes-to-the-interface#items))
 - `SPARSE_GRAPH_QUERY(graph_key, attribute)` (Executes a sparse graph query inline)
+- `NODE_VALUE(node_key, attribute)` (Fetches an attribute from a node with a `node_key`)
+- `NODE_EFFICIENCY(node_key, direction, carrier)` (Fetches an efficiency from a `node_key` with a certain direction)
+- `EDGE_VALUE(edge_key, attribute)` (Fetches an attribute from an edge with an `edge_key`)
 - `EB(use, carrier)` (Reads from the parent's dataset energy balance)
 - `AREA(key)` (Reads from the parent's dataset area file)
 - `SHARE(key, attribute)` (Reads from the parent's dataset share values)
